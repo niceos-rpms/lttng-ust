@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://lttng.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-only AND MIT AND GPL-2.0-only AND BSD-3-Clause AND BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "lttng-ust",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lttng-ust"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.14.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9ff4d9b1f57d8e8833b328c125e3b7117ee45495f8a464f445cca8a7933c343f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4a5ad5a30b31f2dd80fbe71658cfd1024e6b5b4d149aec2fb0c0a8e5541d1efe"
+        }
+      ],
+      "purl": "pkg:rpm/lttng-ust@2.14.0-1",
+      "type": "library",
+      "version": "2.14.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "82cdfd304bbb2b2b7d17cc951a6756b37a9f73868ec0ba7db448a0d5ca51b763"
+        }
+      ],
+      "name": "lttng-ust-2.14.0.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://lttng.org/files/lttng-ust/lttng-ust-2.14.0.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lttng-ust-2.14.0.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bf5800beb215021bf149cb9f388dc54eea0ac8c0cf9a429760f95b2b02d78d5b"
+        }
+      ],
+      "name": "lttng-gen-tp-shebang.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/lttng-ust/raw/rawhide/f/lttng-gen-tp-shebang.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "lttng-gen-tp-shebang.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://lttng.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-only AND MIT AND GPL-2.0-only AND BSD-3-Clause AND BSD-2-Clause"
+          }
+        }
+      ],
+      "name": "lttng-ust",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "lttng-ust"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.14.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "9ff4d9b1f57d8e8833b328c125e3b7117ee45495f8a464f445cca8a7933c343f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4a5ad5a30b31f2dd80fbe71658cfd1024e6b5b4d149aec2fb0c0a8e5541d1efe"
+        }
+      ],
+      "purl": "pkg:rpm/lttng-ust@2.14.0-1",
+      "type": "library",
+      "version": "2.14.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,122 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:lttng-ust:lttng-ust:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "gnupg2",
+      "libtool",
+      "libuuid-devel",
+      "make",
+      "numactl-devel",
+      "pkgconfig",
+      "python3-devel",
+      "python3-setuptools",
+      "userspace-rcu-devel >= 0.12.0"
+    ],
+    "Requires": [
+      "lttng-ust(x86-64) = 2.14.0-1",
+      "systemtap-sdt-devel(x86-64)",
+      "userspace-rcu-devel(x86-64)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/lttng-ust@2.14.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4a5ad5a30b31f2dd80fbe71658cfd1024e6b5b4d149aec2fb0c0a8e5541d1efe",
+  "metadata_format": 2,
+  "package_dir": "lttng-ust",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/lttng-ust.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "lttng-ust-2.14.0.tar.bz2",
+        "gost12": "3e86669e78d36b37f9e39d7d7a9f58c8a7648820f8ceb9b73db377caa03da4f0",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "lttng-ust-2.14.0.tar.bz2",
+        "remote_url": "https://lttng.org/files/lttng-ust/lttng-ust-2.14.0.tar.bz2",
+        "sha256": "82cdfd304bbb2b2b7d17cc951a6756b37a9f73868ec0ba7db448a0d5ca51b763",
+        "size": 1391236,
+        "token": "https://lttng.org/files/lttng-ust/lttng-ust-2.14.0.tar.bz2",
+        "wanted": "lttng-ust-2.14.0.tar.bz2"
+      },
+      {
+        "dst_name": "lttng-gen-tp-shebang.patch",
+        "gost12": "2fcccacac1f987fed0d664b71f8c68bd4a9d75244c7e31bc35b17c300d169a58",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "lttng-gen-tp-shebang.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/lttng-ust/raw/rawhide/f/lttng-gen-tp-shebang.patch",
+        "sha256": "bf5800beb215021bf149cb9f388dc54eea0ac8c0cf9a429760f95b2b02d78d5b",
+        "size": 351,
+        "token": "https://src.fedoraproject.org/rpms/lttng-ust/raw/rawhide/f/lttng-gen-tp-shebang.patch",
+        "wanted": "lttng-gen-tp-shebang.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.14.0-1",
+    "gost12": "62704fc0c85b176ff2adb84ba57b2677fc4a22500480a04014b81441fbf95f67",
+    "license": "LGPL-2.1-only AND MIT AND GPL-2.0-only AND BSD-3-Clause AND BSD-2-Clause",
+    "name_tag": "lttng-ust",
+    "preprocessed_sha256": "fe59f5262e7b5fe6265f92b7790a8be4ffd0e70bf224d25a883b027b5728a10d",
+    "release": "1",
+    "sha256": "9ff4d9b1f57d8e8833b328c125e3b7117ee45495f8a464f445cca8a7933c343f",
+    "summary": "LTTng Userspace Tracer library",
+    "url": "https://lttng.org",
+    "version": "2.14.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "lttng.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}

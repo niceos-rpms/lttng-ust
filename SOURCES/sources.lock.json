@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "lttng-ust-2.14.0.tar.bz2",
+      "gost12": "3e86669e78d36b37f9e39d7d7a9f58c8a7648820f8ceb9b73db377caa03da4f0",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "lttng-ust-2.14.0.tar.bz2",
+      "remote_url": "https://lttng.org/files/lttng-ust/lttng-ust-2.14.0.tar.bz2",
+      "sha256": "82cdfd304bbb2b2b7d17cc951a6756b37a9f73868ec0ba7db448a0d5ca51b763",
+      "size": 1391236,
+      "token": "https://lttng.org/files/lttng-ust/lttng-ust-2.14.0.tar.bz2",
+      "wanted": "lttng-ust-2.14.0.tar.bz2"
+    },
+    {
+      "dst_name": "lttng-gen-tp-shebang.patch",
+      "gost12": "2fcccacac1f987fed0d664b71f8c68bd4a9d75244c7e31bc35b17c300d169a58",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "lttng-gen-tp-shebang.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/lttng-ust/raw/rawhide/f/lttng-gen-tp-shebang.patch",
+      "sha256": "bf5800beb215021bf149cb9f388dc54eea0ac8c0cf9a429760f95b2b02d78d5b",
+      "size": 351,
+      "token": "https://src.fedoraproject.org/rpms/lttng-ust/raw/rawhide/f/lttng-gen-tp-shebang.patch",
+      "wanted": "lttng-gen-tp-shebang.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "lttng-ust",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.14.0-1",
+    "name": "lttng-ust",
+    "release": "1",
+    "version": "2.14.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "lttng-ust.spec",
+    "gost12": "62704fc0c85b176ff2adb84ba57b2677fc4a22500480a04014b81441fbf95f67",
+    "preprocessed_sha256": "fe59f5262e7b5fe6265f92b7790a8be4ffd0e70bf224d25a883b027b5728a10d",
+    "sha256": "9ff4d9b1f57d8e8833b328c125e3b7117ee45495f8a464f445cca8a7933c343f"
+  }
+}
